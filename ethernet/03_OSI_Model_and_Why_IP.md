@@ -64,3 +64,17 @@ With IPv6, every laptop and lightbulb in your house *could* have its own globall
 - **Convenience**: Typing `192.168.1.1` to configure your home Wi-Fi router is incredibly easy for humans. Typing an IPv6 address like `fe80::1ff:fe23:4567:890a` is a nightmare.
 
 While IPv6 has its own version of "private" local addresses (called Unique Local Addresses), the old `192.168.x.x` standard is so ingrained in our habits and provides such an easy layer of security that it isn't going away anytime soon.
+
+## 4. How does a VPN (Virtual Private Network) work?
+
+Now that you understand Public IPs, Private IPs, and Routing, understanding a VPN is simple!
+
+Normally, when you request `google.com`, your ISP routes the packet, meaning your ISP knows exactly what websites you visit. Also, Google sees your router's Public IP, so they know your physical city.
+
+A VPN solves this by creating an **encrypted tunnel**:
+1. **The Matryoshka Doll (Tunneling)**: Instead of sending an IP packet addressed to Google, your computer takes that packet, encrypts it (turns it into gibberish), and wraps it *inside a completely new IP packet* addressed to the VPN Server.
+2. **The ISP's View**: Your ISP routes the packet, but all they see is encrypted data going to the VPN Server's Public IP. They cannot see the inner packet destined for Google.
+3. **The VPN Server**: The VPN server receives the packet, strips off the outer layer, decrypts the inner packet, and sends the request to Google.
+4. **The Website's View**: Google gets the request from the VPN Server's Public IP. Google has no idea who you are or what your real home IP is.
+
+**Corporate VPNs**: This exact same "tunneling" trick is how Corporate VPNs work. If your office uses the private IP block `10.0.0.x`, you can't reach it from your house because private IPs aren't allowed on the internet. But if you connect to the office VPN server, the server assigns your laptop a virtual `10.0.0.x` address. The encrypted tunnel acts like a virtual, 10-mile-long Ethernet cable plugging your laptop directly into the office switch!
