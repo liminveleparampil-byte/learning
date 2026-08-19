@@ -77,4 +77,10 @@ A VPN solves this by creating an **encrypted tunnel**:
 3. **The VPN Server**: The VPN server receives the packet, strips off the outer layer, decrypts the inner packet, and sends the request to Google.
 4. **The Website's View**: Google gets the request from the VPN Server's Public IP. Google has no idea who you are or what your real home IP is.
 
+**Commercial VPNs (Changing your location)**:
+Yes, VPN servers have real, Public IPs! VPN companies rent hundreds of physical servers in data centers all around the world.
+- When you click "Japan" in your VPN app, the app simply builds the encrypted tunnel directly to a physical server sitting in Tokyo.
+- That Tokyo server has a Public IP that IANA and the APNIC registry officially assigned to Japan.
+- So, when that Tokyo server decrypts your packet and forwards your request to Netflix, Netflix looks at the Public IP, checks a GeoIP database, and says, *"Ah, this request is coming from Japan!"* Netflix then serves you Japanese shows, completely unaware that the Tokyo server is secretly tunneling those video frames all the way back to your house.
+
 **Corporate VPNs**: This exact same "tunneling" trick is how Corporate VPNs work. If your office uses the private IP block `10.0.0.x`, you can't reach it from your house because private IPs aren't allowed on the internet. But if you connect to the office VPN server, the server assigns your laptop a virtual `10.0.0.x` address. The encrypted tunnel acts like a virtual, 10-mile-long Ethernet cable plugging your laptop directly into the office switch!
