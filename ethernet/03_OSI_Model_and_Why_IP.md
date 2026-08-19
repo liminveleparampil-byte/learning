@@ -48,3 +48,12 @@ When your phone (`192.168.1.5`) wants to load Google, it sends the request to yo
 To fix the shortage, engineers created IPv6, which uses a massive 128-bit numbering system.
 - **Format**: Eight groups of hexadecimal numbers separated by colons (e.g., `2001:0db8:85a3:0000:0000:8a2e:0370:7334`).
 - **The Solution**: IPv6 provides approximately 340 undecillion addresses (340 followed by 36 zeros). That is enough addresses to assign an IP to every single atom on the surface of the Earth. With IPv6, every device can have a permanent, globally unique address again without complex workarounds.
+
+#### How do IPv4 and IPv6 work together? (Dual Stack)
+If IPv6 is the new standard, why don't you ever see it, and how does your phone still talk to old IPv4 websites?
+
+1. **You don't notice it because the OS hides it**: Your operating system (Windows, iOS, Android) and your web browser are smart enough to handle IPv6 completely invisibly. When you type `google.com`, the browser asks for the IP address. If the DNS server returns an IPv6 address, the browser just uses it silently in the background!
+2. **Dual Stack**: They are not mutually exclusive. Almost all modern phones, laptops, and home routers run a **Dual Stack**. This means your phone actually has *two* IP addresses assigned to it at the same time: one old IPv4 address and one new IPv6 address.
+   - If you visit an older website that only speaks IPv4, your phone uses its IPv4 address.
+   - If you visit a modern website like Netflix or Facebook, your phone prefers its IPv6 address.
+3. **Translation (NAT64)**: If a phone company *only* gives you an IPv6 address (which is very common on mobile networks like T-Mobile today), and you try to reach an old IPv4 server, the phone company's massive routers will intercept the traffic, translate your IPv6 packet into an IPv4 packet, and forward it on your behalf!
