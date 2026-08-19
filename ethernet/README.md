@@ -20,3 +20,4 @@ I recommend reading through these notes in the following order to build your und
 
 ### Reference
 9. **[09_Technical_Glossary.md](./09_Technical_Glossary.md)**: A living dictionary of common networking acronyms (MAC, PHY, MTU, Switch, etc.).
+10. **[10_How_Addresses_Are_Managed.md](./10_How_Addresses_Are_Managed.md)**: How 32-bit IPs work, who distributes global IP addresses (IANA), and how MAC addresses are kept globally unique (IEEE).
