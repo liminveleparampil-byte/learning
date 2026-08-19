@@ -57,3 +57,10 @@ If IPv6 is the new standard, why don't you ever see it, and how does your phone 
    - If you visit an older website that only speaks IPv4, your phone uses its IPv4 address.
    - If you visit a modern website like Netflix or Facebook, your phone prefers its IPv6 address.
 3. **Translation (NAT64)**: If a phone company *only* gives you an IPv6 address (which is very common on mobile networks like T-Mobile today), and you try to reach an old IPv4 server, the phone company's massive routers will intercept the traffic, translate your IPv6 packet into an IPv4 packet, and forward it on your behalf!
+
+#### If IPv6 solves the shortage, why do we still use `192.168.x.x` at home?
+With IPv6, every laptop and lightbulb in your house *could* have its own globally unique, public IP address. But almost everyone still uses `192.168.x.x` behind a router for two reasons:
+- **Accidental Security**: Because NAT hides your private `192.168` devices behind a single router, hackers on the internet cannot reach your laptop directly. The router simply drops incoming requests that you didn't ask for. It acts as a free, built-in firewall.
+- **Convenience**: Typing `192.168.1.1` to configure your home Wi-Fi router is incredibly easy for humans. Typing an IPv6 address like `fe80::1ff:fe23:4567:890a` is a nightmare.
+
+While IPv6 has its own version of "private" local addresses (called Unique Local Addresses), the old `192.168.x.x` standard is so ingrained in our habits and provides such an easy layer of security that it isn't going away anytime soon.
