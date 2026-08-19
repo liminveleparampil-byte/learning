@@ -6,6 +6,7 @@ This repository is dedicated to keeping track of everything I learn. It serves a
 
 *(You can add topics here as you learn, for example:)*
 
+* **[Ethernet](./ethernet/)**: Networking basics, OSI model, and Ethernet protocols.
 * **Programming Languages**: (e.g., Python, Rust, JavaScript)
 * **Tools & Frameworks**: (e.g., React, Docker, Git)
 * **Concepts**: (e.g., Data Structures, System Design, Algorithms)
