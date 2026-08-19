@@ -4,6 +4,10 @@ Once we have **Ethernet** (Layer 2) carrying our data locally, and **IP** (Layer
 
 This is where Layer 4 (Transport) and specialized protocols come in. Think of the IP packet as a delivery truck. The protocols below decide what kind of service the truck provides and what box goes inside.
 
+**Does a router need to understand TCP or UDP to route traffic?**
+Generally, no! A core internet router only looks at the **IP address** (Layer 3) to route the packet to the correct city. It doesn't care if the packet contains TCP, UDP, or ICMP. It just acts as a dumb mailman moving the envelope.
+*However*, your home router **does** look at TCP and UDP "ports" when it performs NAT (Network Address Translation) so it knows exactly which phone or laptop inside your house to send the return traffic to.
+
 ## 1. ICMP (Internet Control Message Protocol)
 If IP is the delivery system, ICMP is the **customer service and reporting system**.
 - **Purpose**: It does not carry application data (like a webpage). Instead, it carries diagnostic and error messages.

@@ -15,6 +15,7 @@ To solve this, we needed a logical address system, similar to a **Mailing Addres
 This is where the **Internet Protocol (IP)** comes in. It operates at "Layer 3" (the Network Layer), sitting right on top of Ethernet (Layer 2).
 
 - **Routing**: IP addresses are hierarchical. A router can look at an IP address like `104.244.42.1` and immediately know, "Ah, this belongs to a network in California." It routes the traffic in that general direction without needing to know exactly who the final computer is.
+  - *How does a router know every IP?* It doesn't! Your home router only knows about the devices inside your house. For everything else, it has a **Default Gateway** rule: *"If I don't know the IP, just send it up the wire to my ISP."* Your ISP's massive core routers use a protocol called **BGP (Border Gateway Protocol)**. BGP routers constantly talk to each other to map out the fastest paths to large IP blocks (like `104.x.x.x`), rather than memorizing every single individual IP. 
 - **Network Independence**: Ethernet is just one physical medium. Your phone uses Wi-Fi. Your TV might use Fiber Optics. A server might use Ethernet. The **IP** system is universal. It takes an IP packet and can wrap it in an Ethernet frame, then strip it and wrap it in a Wi-Fi frame, allowing completely different technologies to talk to each other.
 
 ### The Flow of Data
