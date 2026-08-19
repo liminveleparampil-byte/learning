@@ -10,7 +10,7 @@ I recommend reading through these notes in the following order to build your und
 1. **[01_History_and_Basics.md](./01_History_and_Basics.md)**: Why Ethernet was invented and the core concept of CSMA/CD.
 2. **[02_How_Ethernet_Works_MAC_and_Frames.md](./02_How_Ethernet_Works_MAC_and_Frames.md)**: How devices physically connect, MAC addresses, Ethernet Frames, and Switches.
 3. **[03_OSI_Model_and_Why_IP.md](./03_OSI_Model_and_Why_IP.md)**: Why MAC addresses aren't enough for the internet, what IP addresses do, and IPv4 vs. IPv6.
-4. **[04_Protocols_TCP_UDP_ICMP.md](./04_Protocols_TCP_UDP_ICMP.md)**: The transport layer: how ping works (ICMP), and the difference between TCP and UDP.
+4. **[04_Network_Protocols_Overview.md](./04_Network_Protocols_Overview.md)**: The transport and application layers: how ping works (ICMP), TCP vs UDP, HTTP, DNS, DHCP, and ARP.
 
 ### Part 2: Embedded Hardware & Linux Implementation
 5. **[05_Hardware_Architecture_MAC_PHY.md](./05_Hardware_Architecture_MAC_PHY.md)**: The physical hardware split (MAC vs. PHY) and the physical buses connecting them (RGMII, MDIO).
