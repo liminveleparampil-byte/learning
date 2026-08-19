@@ -8,6 +8,13 @@ Every Ethernet device (your laptop, your phone, a smart TV) has a **MAC Address*
 - It is permanently burned into the hardware chip at the factory.
 - **It is completely unique.** No two Ethernet devices in the entire world have the same MAC address.
 
+### How do manufacturers avoid using the same MAC address?
+If every network card needs a globally unique MAC address, how do companies like Apple, Intel, and Realtek guarantee they don't accidentally print the same MAC address on two different chips? This is managed by the **IEEE** (Institute of Electrical and Electronics Engineers). 
+
+The IEEE splits the 48-bit MAC address perfectly in half:
+- **The First Half (The OUI)**: The first 24 bits (`00:1A:2B`) are the Organizationally Unique Identifier. A manufacturer pays the IEEE to "buy" an OUI. Once Apple buys `00:1A:2B`, the IEEE publicly registers it, and no other company can use it.
+- **The Second Half (The Device ID)**: The remaining 24 bits (`3C:4D:5E`) are controlled entirely by the manufacturer. Since the manufacturer knows they are the *only* ones allowed to use their OUI, all they have to do is make sure their own assembly line counts up sequentially. Because the first half is globally unique, and the second half is locally unique to the factory, the final 48-bit MAC address is guaranteed to be globally unique!
+
 If Computer A wants to talk to Computer B on the same physical cable, it just shouts: *"Hey! I am 00:1A... and I have a message for 3C:4D..."*
 
 ## 2. The Ethernet Frame (The Envelope)
