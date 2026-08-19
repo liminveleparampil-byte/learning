@@ -29,8 +29,20 @@ When IP was first designed in the 1980s, the creators used a 32-bit numbering sy
 ### IPv4 (Internet Protocol version 4)
 - **Format**: Four numbers separated by dots (e.g., `192.168.1.1`).
 - **The 32-bit Math**: Computers only see binary. An IPv4 address is exactly **32 bits** long. To make it readable, we split those 32 bits into four 8-bit chunks. `192` in binary is `11000000`, `168` is `10101000`, and so on. So `192.168.1.1` is actually `11000000101010000000000100000001`!
-- **Who hands out IP Addresses?**: The global IP space is managed by **IANA** (Internet Assigned Numbers Authority). They give massive blocks to 5 Regional Internet Registries (RIRs like ARIN for North America, RIPE for Europe). The RIRs sell them to your local ISPs. Because of this top-down geographic distribution, databases can map an IP address to a specific country or city! *(Note: `192.168.x.x` is an exception. It is a "Private" block that IANA reserved so anyone can use it inside their home without asking for permission).*
-- **The Shortage**: 32 bits means there are only about **4.3 billion** unique addresses possible. With smartphones and smart TVs, we completely ran out of IPv4 addresses around 2011.
+- **Who hands out IP Addresses?**: The global IP space is managed by **IANA** (Internet Assigned Numbers Authority). They give massive blocks to 5 Regional Registries (like ARIN for North America). Those registries sell them to ISPs. Because of this top-down geographic distribution, a Public IP address *can* often be mapped to a specific country or city by a database.
+
+### Public vs. Private IPs (The Exception to the Rule)
+You might wonder: *If IPs are assigned by location and strictly managed, why does almost everyone's home router use `192.168.1.1`?*
+
+When the internet started running out of the 4.3 billion available IPv4 addresses, engineers created a clever workaround called **NAT (Network Address Translation)** and designated certain IP blocks as **Private**.
+
+- **Public IPs**: These must be globally unique. If your home has a Public IP of `104.244.42.1`, no one else in the world can have it. The internet knows exactly where you are.
+- **Private IPs (`192.168.x.x`, `10.x.x.x`)**: IANA officially reserved these numbers and said: *"These are fake, internal-only addresses. They will never be allowed on the global internet."* 
+
+Because they aren't on the global internet, **anyone** can use them inside their own house. Your phone can be `192.168.1.5` and my phone can be `192.168.1.5`. We don't conflict because those numbers never leave our respective houses.
+
+**How do you access the internet with a Private IP?**
+When your phone (`192.168.1.5`) wants to load Google, it sends the request to your Router. Your Router has **one** real Public IP assigned by your ISP. The Router translates your private request, sends it to Google using the Public IP, gets the response, and translates it back to your phone. This is called **NAT**!
 
 ### IPv6 (Internet Protocol version 6)
 To fix the shortage, engineers created IPv6, which uses a massive 128-bit numbering system.
