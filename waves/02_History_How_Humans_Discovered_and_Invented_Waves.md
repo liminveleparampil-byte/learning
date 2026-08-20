@@ -127,3 +127,25 @@ No human has ever visited the Sun (it is 150 million km away and a giant ball of
   Earth orbits the Sun once every 365 days at a distance of 150 million km.
   - To keep Earth moving in an orbit of that size without flying off into deep space, the Sun's gravitational pull must be a specific strength.
   - Using Newton's gravity laws, scientists calculated that the Sun's mass must be **2 × 10³⁰ kg** (330,000 times heavier than Earth!).
+
+---
+
+### 6.1 Are Calculated Space Distances Wrong Because Gravity Distorts Light?
+
+Great critical thinking! You might ask: *"If gravity bends and delays light, doesn't that mean all our calculated space distances are WRONG?"*
+
+**NO, our calculated distances are 100% accurate because of 3 key reasons**:
+
+#### 1. Scientists ALREADY Calculate & Subtract Gravitational Delay (The Shapiro Time Delay)
+In 1964, astrophysicist **Irwin Shapiro** proved that when a radar or laser pulse passes near a massive body (like the Sun), gravity causes a tiny time delay (a few microseconds).
+- **The Solution**: NASA and observatories explicitly calculate Einstein's **Shapiro Delay** using General Relativity and **subtract those microseconds** from the travel time before calculating distance!
+- **Proof**: NASA spacecraft like Cassini (at Saturn) and Viking (at Mars) tested and confirmed Shapiro's exact gravitational delay formula down to 0.001% precision.
+
+#### 2. Gravity in Our Solar System is Too Weak to Cause Large Distortions
+- Gravity only causes massive bending/delays near extreme objects like **Black Holes** or **Neutron Stars**.
+- For Earth, the Moon, and the Sun, gravity's time delay on a laser pulse is only **a few microseconds**—a tiny fraction of 1%!
+
+#### 3. We Cross-Check with Pure Geometry (Which Doesn't Depend on Light Speed)
+Astronomers don't rely *only* on light travel time. They cross-check distances using **Triangulation / Parallax**:
+- Parallax uses simple 7th-grade geometry angles (like measuring triangles on a land survey map). Geometry math is completely independent of light speed or gravity distortion!
+- Because laser distance (with Shapiro delay subtracted) matches pure geometric parallax distance down to the millimeter, we know our calculated distances are 100% correct.
