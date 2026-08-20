@@ -134,6 +134,24 @@ George Eastman's invention of **Celluloid Roll Film** changed photography foreve
 #### Why Roll Film Revolutionized the World:
 Instead of carrying heavy glass plates and liquid chemicals for a single photo, a tiny spool of celluloid roll film allowed anyone to snap **24, 36, or 100 photos in a row** on a single plastic strip inside a small handheld box!
 
+### 5. Why Was Early Roll Film Exclusively Black & White? (And When Did Color Arrive?)
+
+**YES!** Early celluloid roll film was what everyone calls **Black and White Film**.
+
+#### Why Was Early Film Only Black & White?
+Silver halide chemistry is inherently **colorblind**:
+- Where light hits silver halide crystals $\rightarrow$ turns into **dark black metallic silver**.
+- Where no light hits $\rightarrow$ chemical washes away leaving **white / clear paper**.
+- Silver crystals only react to *light intensity* (brightness), not the color wavelength. So early film could only record shades of black, gray, and white!
+
+#### When Did Color Film Arrive? (Kodachrome, 1935)
+To capture real-world colors on chemical film, Eastman Kodak invented **Kodachrome Color Film in 1935**:
+- Instead of 1 chemical layer, Kodachrome stacked **3 separate chemical emulsion layers** onto the flexible plastic strip:
+  1. **Top Layer**: Sensitive to **Blue light** (develops Yellow dye).
+  2. **Middle Layer**: Sensitive to **Green light** (develops Magenta dye).
+  3. **Bottom Layer**: Sensitive to **Red light** (develops Cyan dye).
+- When developed in darkroom chemical baths, the three combined dye layers created vibrant, true-to-life full-color photographs!
+
 ---
 
 ## 3. Era 3: The Digital Era (CCD & CMOS Sensors, 1969 – Present)
