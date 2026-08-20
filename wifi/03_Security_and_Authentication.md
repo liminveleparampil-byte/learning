@@ -1,0 +1,68 @@
+# Wi-Fi Security, Authentication, and Embedded Architecture
+
+Wireless security operates at multiple layers to protect data from over-the-air eavesdropping, unauthorized device connection, and spoofing.
+
+---
+
+## 1. Evolution of Wi-Fi Security Protocols
+
+| Security Standard | Encryption Cipher | Authentication Method | Security Level | Key Vulnerability |
+| :--- | :--- | :--- | :--- | :--- |
+| **WEP** (Legacy) | RC4 | Static Key | ❌ **Broken** | Easily cracked in <60 seconds. |
+| **WPA** | TKIP | PSK (Pre-Shared Key) | ❌ **Deprecated** | Flawed TKIP MIC algorithm. |
+| **WPA2-Personal** | AES-CCMP | PSK (Pre-Shared Key) | ⚠️ **Good** | Vulnerable to offline dictionary attacks if 4-Way Handshake is captured. |
+| **WPA2-Enterprise** | AES-CCMP | 802.1X / RADIUS (EAP-TLS) | ✅ **High** | Requires a central RADIUS authentication server. |
+| **WPA3-Personal** | AES-GCMP-256 | SAE (Simultaneous Authentication of Equals) | 🔒 **Maximum** | Immune to offline dictionary attacks; mandates PMF (Protected Management Frames). |
+
+---
+
+## 2. The 4-Way Handshake (How WPA2 Secures Your Connection)
+
+When your embedded board connects to a WPA2 Access Point, it negotiates secret encryption keys without ever sending the actual password over the air:
+
+1. **Pairwise Master Key (PMK)**: Derived locally from `Wi-Fi Password + SSID Name`.
+2. **Message 1 (AP $\rightarrow$ Board)**: AP sends a random number (`ANonce`).
+3. **Message 2 (Board $\rightarrow$ AP)**: Board generates its own random number (`SNonce`), calculates the **Pairwise Transient Key (PTK)** locally, and sends `SNonce` + MIC hash to AP.
+4. **Message 3 (AP $\rightarrow$ Board)**: AP calculates PTK locally, verifies MIC, and sends GTK (Group Transient Key for broadcast traffic).
+5. **Message 4 (Board $\rightarrow$ AP)**: Board confirms keys are active. All subsequent 802.11 frames are encrypted using PTK.
+
+---
+
+## 3. Case Study: Secure Production Embedded Camera Architecture
+
+### System Design Overview
+An industrial embedded Linux camera device boots up with the following architecture:
+- **Services Started on Boot**: AI Inference Pipeline, ISP Camera Driver, Video Streaming Engine, ONVIF Server, and Local Storage Recorder.
+- **Stand-alone Fallback Mode**: If no server is connected, the device records video locally to onboard storage (e.g. eMMC / SD / NVMe).
+- **Secure Server Connection**: A central App connects using **HTTPS + Secret Key / Certificates (mTLS)** to manage all camera functions (live streaming, AI metadata, controls).
+
+---
+
+### Security Evaluation of This Architecture
+
+$$\begin{aligned}
+\mathbf{\text{Overall Security Level:}} &\quad \mathbf{\text{EXCELLENT (Enterprise-Grade Security)}} \\
+\text{Air Eavesdropping (Monitor Mode):} &\quad \mathbf{\text{IMPOSSIBLE (Encrypted by TLS + WPA2/3)}} \\
+\text{Wired Tapping / ARP Spoofing:} &\quad \mathbf{\text{IMPOSSIBLE (Encrypted by TLS)}} \\
+\text{Unauthorized Device Control:} &\quad \mathbf{\text{BLOCKED (Requires Client Certificate)}}
+\end{aligned}$$
+
+#### Why This Design Is Extremely Secure:
+1. **mTLS (Mutual TLS / Client Certificates)**:
+   - Standard TLS only authenticates the camera (Server). **mTLS** requires BOTH the camera AND the connecting App to present valid cryptographic X.509 certificates.
+   - An attacker on the same local network cannot even establish a TCP/TLS connection to control the camera because they lack the valid client certificate key pair!
+2. **End-to-End Encryption (HTTPS)**:
+   - Video streaming payloads, AI metadata, and control commands are wrapped inside TLS.
+   - Anyone sniffing Wi-Fi (Monitor Mode) or Ethernet (ARP Spoofing) only sees unreadable encrypted binary noise.
+3. **Local Storage Fallback Protection**:
+   - If an attacker attempts a Denial-of-Service (DoS) or network jamming attack, the camera gracefully falls back to local recording—preventing any video loss.
+
+---
+
+### Advanced Hardening Recommendations for Production
+
+| Threat Vector | Mitigation Strategy |
+| :--- | :--- |
+| **Physical SD Card Theft** | Encrypt onboard storage using Linux **LUKS / dm-crypt** tied to a hardware Secure Element / TPM / NXP CAAM crypto engine. |
+| **ONVIF Protocol Leak** | Ensure the ONVIF service binds **exclusively to HTTPS/TLS** (block unencrypted HTTP port 80 ONVIF endpoints). |
+| **Wi-Fi Deauth Jamming** | Enforce **WPA3-Personal or WPA2-PMF (Protected Management Frames)** so attackers cannot send fake Deauthentication frames to disconnect the camera from Wi-Fi. |
