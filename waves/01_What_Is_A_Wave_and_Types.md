@@ -237,3 +237,28 @@ NASA and observatories fire high-power megawatt pulsed lasers through giant tele
 
 - **Travel Time**: The laser beam takes **1.28 seconds** to reach the Moon and **1.28 seconds** to reflect back (**2.56 seconds total round trip**).
 - **Single Photon Detection**: Out of trillions of photons fired into the sky, usually only **1 single photon** makes it back to the telescope detector on Earth! But ultra-sensitive detectors measure that returning photon to calculate the distance to the Moon down to the millimeter.
+
+---
+
+## 5. Can a Magnet Disturb Electromagnetic (Wi-Fi / Light) Waves?
+
+### The Short Answer:
+* **In Free Air or Vacuum: NO!** A magnet does **NOT** disturb, bend, or block Wi-Fi signals, radio waves, or light beams as they travel through the air.
+* If you place a powerful Neodymium magnet next to a Wi-Fi router or shine a laser pointer past a magnet, the waves pass straight through the magnetic field completely undisturbed!
+
+---
+
+### Why Don't Magnets Affect EM Waves in the Air?
+
+1. **Photons Have Zero Charge**: Electromagnetic waves (photons) have zero electric charge and zero magnetic charge.
+2. **Field Superposition**: In air or vacuum, static magnetic fields and oscillating radio waves pass right through each other without interacting (Superposition).
+
+---
+
+### When CAN a Magnet Influence EM Waves? (The 2 Special Cases)
+
+1. **Inside Special Physical Materials (The Faraday Effect)**:
+   When light or radio waves pass through a **glass lens or crystal** exposed to a powerful magnetic field, the magnet shifts the electrons in the glass, which **rotates the polarization angle** of the light beam.
+
+2. **Disturbing Hardware Circuits (Not the Waves)**:
+   While a magnet cannot disturb radio waves in the air, placing a powerful magnet directly on a device can distort metal inductors, transformers, or antennas **inside the circuit board**!
