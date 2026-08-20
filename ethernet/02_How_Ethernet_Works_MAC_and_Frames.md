@@ -42,9 +42,28 @@ The switch keeps a memory table (called an ARP table / MAC address table) of whi
 - It looks at its table: *"Ah, 3C:4D... is plugged into Port 4."*
 - It forwards the electrical signal **only** out of Port 4.
 
-This prevents data collisions and keeps your network incredibly fast!
+## 4. Security: Ethernet vs. Wi-Fi (Can a Hacker Intercept Wired Cameras?)
 
-## The Limitation
-This system is flawless for a local room or building (A Local Area Network, or LAN). But an Ethernet Switch has no idea what to do if you ask it to send a frame to a computer in a different country. The Switch only knows about the cables physically plugged into it.
+What if the 10–20 security cameras use **Ethernet cables** plugged into a switch instead of Wi-Fi?
 
-That limitation is the exact reason why **IP Addresses** had to be invented...
+### Why Ethernet is MUCH More Secure Than Wi-Fi
+- **No Over-The-Air Sniffing**: Wi-Fi radio waves fly through the air for anyone's antenna to capture in Monitor Mode. Ethernet confines electrical signals inside copper cables inside the building. An attacker sitting outside in a car **cannot** sniff wired Ethernet traffic.
+- **Switches Isolate Traffic**: An Ethernet switch looks at the Destination MAC address and forwards camera traffic **only to the Monitor Room's physical port**. Other ports on the switch do not receive that traffic.
+
+### How an Attacker CAN Still Intercept Wired Ethernet Camera Feeds
+
+If an attacker gets physical access inside the building or plugs a laptop into a wall jack:
+
+1. **Physical Cable Tapping / Exposed Jacks**:
+   If an outdoor camera has an exposed Ethernet cable, an attacker can unplug it, plug in a cheap hardware tap or laptop, and capture unencrypted RTSP video streams.
+
+2. **ARP Spoofing / ARP Poisoning (Man-in-the-Middle Attack)**:
+   If an attacker plugs into *any* Ethernet jack on the same local network, they can send fake ARP replies claiming: *"I am the Monitor Room's MAC address!"*
+   - The switch gets tricked and routes the unencrypted video stream directly to the attacker's laptop.
+   - The attacker views the live video and passes it along to the monitor room (Man-in-the-Middle).
+
+### How Security Engineers Protect Wired Ethernet
+- **802.1X Port Security**: Automatically disables switch ports if an unauthorized device is plugged in.
+- **Dynamic ARP Inspection (DAI)**: Managed switches detect and block fake ARP spoofing attacks.
+- **VLAN Isolation**: Cameras are placed on an isolated Virtual LAN (VLAN) separate from normal office jacks.
+- **RTSPS (`rtsps://`) / TLS**: Using encrypted video protocols ensures camera streams stay unreadable even if someone taps the physical copper wire!
