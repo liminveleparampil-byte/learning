@@ -206,3 +206,34 @@ Every wave in existence can be described by four simple characteristics:
    - How fast the wave travels through its environment.
    - Sound travels through air at ~343 meters per second.
    - Light & Wi-Fi travel through air/space at ~300,000,000 meters per second.
+
+---
+
+## 4. Thought Experiment: Pointing a Laser Pointer at the Moon
+
+If you take a laser pointer, point it at the Moon, and press the button:
+
+### 1. Does the Light Reach the Moon?
+**YES!** Light travels through the vacuum of space at ~300,000 km/s.
+- The Moon is ~384,400 km away from Earth.
+- Your laser beam will hit the surface of the Moon in **1.28 seconds**!
+
+### 2. Can Anyone on Earth See the Dot on the Moon with a Handheld Laser?
+**NO.** You cannot see the dot on the Moon with a normal handheld laser pointer. Here is why:
+
+- **Beam Spreading (Divergence)**: Over 384,400 km, even a tight laser beam spreads out into a giant circle over **1,000 kilometers wide** on the Moon's surface!
+- **Extreme Faintness**: Spreading a tiny 5-milliwatt laser pointer across a 1,000 km circle makes the light far too dim for human eyes or telescopes to detect.
+
+### 3. What If We Use a Massive Observatory Super-Laser? (Lunar Laser Ranging)
+**YES! Scientists do this every single day!**
+
+NASA and observatories fire high-power megawatt pulsed lasers through giant telescopes aimed at **retroreflective mirrors** left on the Moon by Apollo 11, 14, and 15 astronauts!
+
+```
+[ Observatory Laser on Earth ] --- (1.28 sec) ---> [ Apollo Mirror on Moon ]
+             ^                                                    |
+             +------------------- (1.28 sec) ---------------------+
+```
+
+- **Travel Time**: The laser beam takes **1.28 seconds** to reach the Moon and **1.28 seconds** to reflect back (**2.56 seconds total round trip**).
+- **Single Photon Detection**: Out of trillions of photons fired into the sky, usually only **1 single photon** makes it back to the telescope detector on Earth! But ultra-sensitive detectors measure that returning photon to calculate the distance to the Moon down to the millimeter.
