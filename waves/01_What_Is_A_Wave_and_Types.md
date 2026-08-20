@@ -155,6 +155,25 @@ Because every planet is made of a **different amount of mass**:
 
 ---
 
+#### 3. How Does Gravity Trap Light If Light Has Zero Mass?
+
+You might ask: *"Light has no physical mass, so how can gravity pull on it?"*
+
+This was **Albert Einstein's major breakthrough in 1915 (General Relativity)**:
+
+- **Old View (Isaac Newton)**: People thought gravity was a force that pulled directly on physical mass ($F = G \frac{m_1 m_2}{r^2}$). Under this old view, massless light should ignore gravity.
+- **Einstein's Discovery**: **Gravity does NOT pull on mass—Gravity warps physical SPACE itself!**
+
+> **The Laser Pointer & Bent Space Analogy**:
+> Light ALWAYS travels in a straight line through space.
+> - However, if a massive object (like a star or black hole) is present, it **warps and curves the physical space around it**, like a heavy bowling ball bending a rubber trampoline mat.
+> - Light continues traveling in what it thinks is a straight line, but **because the space itself is curved, the light beam curves along with space!**
+
+#### Why Light Cannot Escape a Black Hole:
+At the **Event Horizon** of a black hole, space is bent so violently inward that **all straight paths in space point toward the center singularity**. Light keeps traveling straight forward through space, but because space itself curves back into the black hole, light cannot escape! Light isn't being "pulled down by weight"—it is trapped by the shape of space itself.
+
+---
+
 ## 2. Wave Motion: Transverse vs. Longitudinal
 
 Waves are also classified by **how the wave vibrates relative to the direction it travels**:
