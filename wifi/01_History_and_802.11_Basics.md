@@ -156,3 +156,7 @@ You might ask: *"If my antenna receives all radio waves passing through the air,
   If the Wi-Fi cameras transmit over an unencrypted network or use plain `rtsp://` / `http://` video streams, a hacker standing nearby with a Wi-Fi card in **Monitor Mode** can capture the raw video packets out of the air and reconstruct the **live video streams in real time** using tools like Wireshark or VLC!
 - **Scenario B: Encrypted Network (WPA2/WPA3) + RTSPS (`rtsps://`)** $\longrightarrow$ **NO.**
   If the Wi-Fi network uses WPA2/WPA3 or encrypted video streaming (SRTP/RTSPS), an attacker in Monitor Mode only sees encrypted binary blocks and cannot view the video feeds.
+- **Scenario C: HTTPS Web Control + Plain RTSP (`rtsp://`) with Password** $\longrightarrow$ **YES, HACKER CAN STILL WATCH!**
+  - **The Password Myth**: RTSP password authentication only protects the *initial login* (preventing someone from starting a stream).
+  - Once the monitoring room logs in, plain `rtsp://` streams the actual video frames (RTP H.264/H.265) **completely unencrypted**.
+  - If the Wi-Fi network is unencrypted (or open), a hacker in Monitor Mode **does not need the password at all**! They simply capture the unencrypted video frames floating through the air while the stream is active, and view the live video.
