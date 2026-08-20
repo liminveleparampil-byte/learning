@@ -52,6 +52,30 @@ A **Vacuum** is simply a volume of space that contains **zero (or almost zero) p
 
 ---
 
+### 1.2 How Spaceships Travel & Propel Through a Vacuum
+
+A common misconception is: *"If space is a vacuum with no air, how can a spaceship move or push forward?"*
+
+The answer comes down to two simple rules of physics:
+
+#### 1. Why a Spaceship Keeps Moving (Zero Air Resistance)
+On Earth, a car stops if you take your foot off the gas pedal because **air resistance** and **friction** push back against it.
+- In a vacuum, there is **zero air resistance** and **zero friction**!
+- Once a spaceship fires its rocket engine to reach speed, astronauts can **turn off the engines completely**. The spaceship will coast through space forever at that exact speed without slowing down.
+
+#### 2. How a Rocket Engine Pushes Forward (Newton's 3rd Law)
+- **The Misconception**: People think a rocket engine pushes against the air outside the ship.
+- **The Reality**: A rocket engine **does NOT push against outside air**—it pushes against **its own exhaust gas inside the engine**!
+
+$$\mathbf{\text{Action: }} \text{Shoot heavy gas out the back} \quad \longrightarrow \quad \mathbf{\text{Reaction: }} \text{Rocket gets pushed forward}$$
+
+> **The Skateboard & Heavy Ball Analogy**:
+> Imagine standing on a skateboard on smooth ice holding a heavy 15 kg bowling ball:
+> - If you throw the bowling ball forward as hard as you can (**Action**), you and your skateboard will roll backward (**Reaction**)!
+> - You didn't push against the air—you pushed against the ball! A rocket engine throws millions of hot gas particles out the nozzle, pushing the rocket forward through the empty vacuum.
+
+---
+
 ## 2. Wave Motion: Transverse vs. Longitudinal
 
 Waves are also classified by **how the wave vibrates relative to the direction it travels**:
