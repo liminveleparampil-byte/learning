@@ -136,5 +136,16 @@ Bluetooth earbuds also operate in the 2.4 GHz band, so why don't they crash your
 - Bluetooth doesn't stay on one fixed frequency. It uses **Frequency Hopping**: it jumps between 1,600 different micro-frequencies every second!
 - If a Bluetooth jump collides with a Wi-Fi packet, only 1 tiny packet is lost. Wi-Fi detects the missing packet and retransmits it in under 1 millisecond.
 
-### 4. Mathematical Wave Separation (OFDM)
+### 4. Mathematical Wave Alignment (OFDM)
 Modern Wi-Fi splits a single channel into dozens of sub-frequencies that are **mathematically orthogonal** (their wave peaks align with the exact zero-crossing points of neighboring waves). This allows multiple data streams to travel side-by-side without corrupting each other.
+
+### 5. Security Implications: Monitor Mode & Why Encryption is Mandatory
+You might ask: *"If my antenna receives all radio waves passing through the air, can someone turn off BSSID/MAC filtering and capture everyone's data?"*
+
+**YES! This is called Wi-Fi Packet Sniffing (Monitor Mode)**:
+- Normally, a Wi-Fi driver drops packets not addressed to its MAC address.
+- However, if a Wi-Fi card is switched into **Monitor Mode** (`iw dev wlan0 set type monitor`), it stops filtering MAC addresses and captures **every raw 802.11 frame floating through the air on that channel**.
+
+#### Why can't an attacker easily read your passwords in Monitor Mode?
+1. **WPA2 / WPA3 Wi-Fi Encryption (Layer 2)**: On a secure Wi-Fi network, the payload of every frame is encrypted using unique secret keys (**Pairwise Transient Keys / PTK**). Even if an attacker captures your raw frames in Monitor Mode, the data payload looks like scrambled gibberish.
+2. **HTTPS / TLS Encryption (Layer 7)**: Even on an unencrypted open Wi-Fi network (e.g. coffee shop Wi-Fi), modern websites use **HTTPS**. Your passwords and credit card data are encrypted end-to-end between your browser and the target server.
