@@ -35,6 +35,35 @@ Outside Tree (Bright Light) ---> [ Pinhole ] ---> Project Upside-Down Tree Image
 
 ---
 
+### 1.1 DIY Project: How to Build Your Own Camera Obscura at Home
+
+**YES, ABSOLUTELY!** You can easily build a working Camera Obscura at home using simple household items.
+
+#### Method A: The Shoebox Pinhole Camera (5-Minute Build)
+
+**Materials Needed**:
+- A cardboard shoebox (or cereal box).
+- A small square piece of Aluminum Foil.
+- White Parchment Paper (or tracing paper / wax paper).
+- Tape, scissors, and a pushpin or needle.
+
+**Step-by-Step Instructions**:
+1. **Cut the Aperture Window**: Cut a $2\times2\text{ cm}$ square hole on one short end of the shoebox.
+2. **Make the Pinhole**: Tape aluminum foil over the hole. Poke a single, clean pinhole in the center of the foil using a pin or needle.
+3. **Make the Viewing Screen**: Cut a large square window on the opposite end of the box and tape white parchment paper over it to act as your screen.
+4. **Test It Out**: Stand in a dimly lit room, point the pinhole end toward a bright sunny window outside, and cover your head with a dark towel/t-shirt to block extra ambient light.
+5. **The Result**: You will see a live, upside-down, full-color moving picture of the outside trees, buildings, and sky projected right onto your parchment paper screen!
+
+---
+
+#### Method B: Turn Your Entire Room into a Giant Camera Obscura!
+
+1. On a bright sunny day, block out ALL windows in a bedroom using black trash bags and painter's tape until the room is 100% pitch black.
+2. Poke a single thumbtack hole through the middle of the trash bag covering the window.
+3. Stand back in the dark room and look at the opposite white wall or ceiling: **The entire outside street, trees, cars, and sky will project live upside-down across your bedroom wall!**
+
+---
+
 ## 2. Era 2: The Chemical Photography Era (1826 – 1888)
 
 In the 19th century, scientists asked: *"Can we use light-sensitive chemicals to automatically freeze the projected image forever?"*
