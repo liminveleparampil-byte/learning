@@ -95,7 +95,19 @@ $$\begin{aligned}
 - **Why Routers Show `Home_2.4G` vs `Home_5G`**: This is the exact reason home routers broadcast two separate Wi-Fi names!
   - **`MyHome_5G`**: Connect to this when you are in the same room as the router for ultra-fast 4K streaming and gaming.
   - **`MyHome_2.4G`**: Connect to this when you are upstairs, in the garage, or connecting smart home devices (smart bulbs, security cameras) far from the router.
-- **Automatic Band Steering**: Modern routers combine both under one name (`MyHome`) and automatically steer your phone to 5GHz when close, and down to 2.4GHz when far away!
+- **Automatic Band Steering**: Modern routers combine both under one name (`MyHome`) and steer devices between bands.
+
+#### Who Decides When to Switch: Your Device or The Router?
+In IEEE 802.11 Wi-Fi, **the ultimate decision to switch bands is ALWAYS made by YOUR DEVICE (the client: phone, laptop, or embedded board)**.
+
+Here is how both work together:
+1. **Your Client Device (The Decider)**:
+   - Your phone or board continuously monitors the signal strength (**RSSI** in dBm).
+   - When 5 GHz signal drops below a threshold (e.g. `-75 dBm`), the device's Wi-Fi driver (`wpa_supplicant` in Linux / iOS / Android) scans for a better signal and decides to switch to 2.4 GHz.
+2. **The Wi-Fi Router (The Helper)**:
+   - Modern routers use IEEE standards **802.11k** (Neighbor Report) and **802.11v** (BSS Transition Management).
+   - If the router detects your device's 5 GHz signal fading, it sends an 802.11v message suggesting: *"Hey device, 5 GHz is weak, I recommend switching to 2.4 GHz!"*
+   - The router *suggests*, but your device makes the final choice to switch.
 
 ## 3. Channels and Bandwidth
 
