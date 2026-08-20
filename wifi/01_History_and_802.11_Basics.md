@@ -98,3 +98,17 @@ Think of a **Highway with 11 Lanes** or **FM Radio Stations**:
   - **Channel 6** = 2.437 GHz
   - **Channel 11** = 2.462 GHz
 - By putting your router on Channel 6 and your neighbor's router on Channel 1, both routers transmit simultaneously on separate lanes without colliding!
+
+### 5. Do Air Particles or Wind Disturb Wi-Fi?
+**No!** Air particles, wind, or sound waves do **NOT** disturb Wi-Fi radio waves.
+
+- **Sound Waves (Mechanical)**: Sound requires physical air molecules to bump into each other. If you suck all the air out of a room, sound stops working.
+- **Wi-Fi (Electromagnetic Waves)**: Wi-Fi is an **Electromagnetic Wave** (just like light or X-rays). It does **not** rely on air particles at all—in fact, Wi-Fi radio waves travel perfectly through the empty vacuum of outer space! Moving air, wind, or dust particles have zero effect on Wi-Fi.
+
+### What ACTUALLY Causes Wi-Fi Disturbance & Interference?
+1. **Water Molecules ($H_2O$)**: Water absorbs 2.4 GHz radio waves (this is literally how microwave ovens cook food—2.45 GHz excites water molecules!). High humidity, rain, or **human bodies** (which are 60%+ water) absorb and weaken Wi-Fi signals.
+2. **Metal & Dense Obstacles**: Metal sheets, mirrors, and reinforced concrete reflect or block radio waves.
+3. **RF Noise (Electromagnetic Interference)**:
+   - Microwave ovens (leak 2.4 GHz RF noise).
+   - Bluetooth devices (share the 2.4 GHz spectrum).
+   - Other nearby Wi-Fi routers operating on the exact same channel.
