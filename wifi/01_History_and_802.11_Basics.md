@@ -92,7 +92,10 @@ $$\begin{aligned}
 \end{aligned}$$
 
 #### How Real-World Devices Handle This Trade-off:
-- **Automatic Band Steering**: When you sit next to your router in the living room, your phone connects to **5 GHz / 6 GHz** for max speed. When you walk into the backyard behind 3 concrete walls, your phone automatically switches to **2.4 GHz** so the connection doesn't drop!
+- **Why Routers Show `Home_2.4G` vs `Home_5G`**: This is the exact reason home routers broadcast two separate Wi-Fi names!
+  - **`MyHome_5G`**: Connect to this when you are in the same room as the router for ultra-fast 4K streaming and gaming.
+  - **`MyHome_2.4G`**: Connect to this when you are upstairs, in the garage, or connecting smart home devices (smart bulbs, security cameras) far from the router.
+- **Automatic Band Steering**: Modern routers combine both under one name (`MyHome`) and automatically steer your phone to 5GHz when close, and down to 2.4GHz when far away!
 
 ## 3. Channels and Bandwidth
 
