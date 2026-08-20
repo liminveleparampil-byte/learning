@@ -64,6 +64,37 @@ Outside Tree (Bright Light) ---> [ Pinhole ] ---> Project Upside-Down Tree Image
 
 ---
 
+### 1.2 Why Is the Projected Image Upside Down?
+
+The image projects upside-down because **Light Travels in Straight Lines**.
+
+Imagine pointing a pinhole camera at a tree:
+
+```
+(Top of Tree) \                                 / (Bottom of Screen)
+               \                               /
+                \---> [ Tiny Pinhole ] ------->
+               /                               \
+(Bottom of Tree)/                               \ (Top of Screen)
+```
+
+1. **Light from the TOP of the tree** travels downward in a straight line, passes through the tiny pinhole, and lands on the **BOTTOM** of the screen.
+2. **Light from the BOTTOM of the tree (roots)** travels upward in a straight line, passes through the pinhole, and lands on the **TOP** of the screen.
+3. **Light from the LEFT side** passes through the pinhole and lands on the **RIGHT side** of the screen.
+
+Because all the light rays must cross through the single pinhole point, the projected image naturally flips upside-down and left-to-right!
+
+---
+
+#### Fun Fact: Your Human Eyes Work the Exact Same Way!
+
+Your eyes are natural biological cameras:
+- The lens in your eye projects a **live upside-down image onto your retina** at the back of your eyeball!
+- You don't see the world upside-down because your **brain's visual cortex automatically flips the image right-side up**!
+- Digital cameras work the same way: the lens projects an upside-down image onto the silicon CMOS sensor, and the camera's **Image Signal Processor (ISP)** flips the pixel array before saving the photo!
+
+---
+
 ## 2. Era 2: The Chemical Photography Era (1826 – 1888)
 
 In the 19th century, scientists asked: *"Can we use light-sensitive chemicals to automatically freeze the projected image forever?"*
