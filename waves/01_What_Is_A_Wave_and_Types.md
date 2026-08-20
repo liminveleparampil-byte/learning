@@ -76,6 +76,24 @@ $$\mathbf{\text{Action: }} \text{Shoot heavy gas out the back} \quad \longrighta
 
 ---
 
+### 1.3 What Happens to Water in Space & How Do Asteroids Move?
+
+#### Question A: What Happens If You Release a Bucket of Water in Space?
+If you tip open a bucket of liquid water in the vacuum of space, **two extreme physical events happen almost simultaneously**:
+
+1. **It Boils Instantly**: Water stays liquid on Earth because atmospheric air pressure holds the molecules together. In the vacuum of space, air pressure is **ZERO**, which causes the water to **boil violently into steam instantly** at any temperature!
+2. **It Freezes Instantly**: As the water rapidly vaporizes, rapid evaporative cooling strips away all heat. The remaining liquid droplets instantly freeze into **millions of tiny sparkling ice crystals** floating through space!
+
+#### Question B: How Do Asteroids Move in Space Without Rocket Engines?
+Asteroids don't have engines, so how do they travel through space at 50,000 km/h?
+
+1. **The Initial Push (4.6 Billion Years Ago)**:
+   When our Solar System formed 4.6 billion years ago, a massive cloud of spinning gas, rock, and dust collided violently under gravity. Those ancient planetary collisions gave every asteroid its **initial starting push**.
+2. **Zero Friction Keeps Them Moving Forever**:
+   In a vacuum, there is **zero air resistance** to slow the rock down. Because nothing pushes back against the asteroid, the original push from 4.6 billion years ago keeps it zooming through space at 50,000 km/h forever!
+
+---
+
 ## 2. Wave Motion: Transverse vs. Longitudinal
 
 Waves are also classified by **how the wave vibrates relative to the direction it travels**:
