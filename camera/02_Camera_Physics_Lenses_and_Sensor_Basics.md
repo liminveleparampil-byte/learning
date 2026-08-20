@@ -136,6 +136,31 @@ Instead of relying purely on artificial Gain (high ISO), modern smartphone camer
 
 ---
 
+### 2.3 Lens Cap vs. Shutter: Is the Camera Always Open?
+
+A very common misconception is: *"When I remove the plastic lens cap, isn't the camera continuously open and collecting light until I put the cap back on?"*
+
+The answer depends on whether the camera uses a **Mechanical Shutter** or an **Electronic Shutter**:
+
+```
+[ Plastic Lens Cap ]  ---> External plastic cover protecting glass lens from scratches
+[ Internal Shutter ]  ---> High-speed door sitting INSIDE the camera right in front of the sensor
+```
+
+#### 1. Traditional Cameras & DSLRs (Mechanical Shutter Door)
+- **Removing the Lens Cap**: Light enters the glass lens, BUT the **internal mechanical shutter door remains CLOSED** right in front of the sensor! The sensor is sitting in pitch darkness behind the closed shutter door.
+- **Pressing the Photo Button**:
+  1. The internal door snaps **OPEN** for a fraction of a second (e.g. $1/1000\text{ sec}$).
+  2. Light drops hit the sensor buckets for $1/1000\text{ sec}$.
+  3. The internal door snaps **CLOSED** again immediately!
+
+#### 2. Smartphones & Modern Digital Cameras (Electronic Shutter & Live Preview)
+Smartphones do not have a physical mechanical door flapping open and shut inside:
+- **Live Preview Screen**: When you open your phone's Camera App, the sensor turns ON electronically, capturing 30 or 60 low-resolution preview frames every second so you see a live video on your screen.
+- **Pressing the Capture Button**: The camera chip instantly resets all 12 million buckets to zero, measures light for an exact microsecond window (e.g. $1/1000\text{ sec}$ electronic exposure), and saves that single high-resolution frame as your final photo!
+
+---
+
 ## 3. How Digital Sensors Capture Color (The Bayer Filter)
 
 Silicon image sensors are **completely colorblind**! Silicon pixels only measure the *number of photons* hitting them (brightness/intensity), producing a black-and-white image.
