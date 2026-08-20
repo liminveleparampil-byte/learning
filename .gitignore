@@ -1,0 +1,3 @@
+# Ignore agent configurations
+.agents/
+AGENTS.md
