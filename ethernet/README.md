@@ -14,9 +14,9 @@ I recommend reading through these notes in the following order to build your und
 
 ### Part 2: Embedded Hardware & Linux Implementation
 5. **[05_Hardware_Architecture_MAC_PHY.md](./05_Hardware_Architecture_MAC_PHY.md)**: The physical hardware split (MAC vs. PHY) and the physical buses connecting them (RGMII, MDIO).
-6. **[06_Device_Tree_Configuration.md](./06_Device_Tree_Configuration.md)**: How to describe the MAC, MDIO, and PHY in a Linux `.dts` file.
+6. **[06_Device_Tree_Configuration.md](./06_Device_Tree_Configuration.md)**: Describing MAC, MDIO, and PHY in `.dts`, multi-MAC setups, interface naming (`eth0`/`eth1`), and NXP duplicate MAC fixes.
 7. **[07_Ethernet_Bringup.md](./07_Ethernet_Bringup.md)**: The kernel boot sequence, driver binding, and reading `dmesg` logs.
-8. **[08_Testing_and_Ping.md](./08_Testing_and_Ping.md)**: Verifying the physical link with `ethtool`, bringing up the interface, and tracing a ping request.
+8. **[08_Testing_and_Ping.md](./08_Testing_and_Ping.md)**: Verifying physical link with `ethtool`, ping, tcpdump, MAC overwriting, and Local LAN vs. IT Whitelisting.
 
 ### Reference
 9. **[09_Technical_Glossary.md](./09_Technical_Glossary.md)**: A living dictionary of common networking acronyms (MAC, PHY, MTU, Switch, etc.).
