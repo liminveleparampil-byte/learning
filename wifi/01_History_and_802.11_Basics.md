@@ -160,3 +160,36 @@ You might ask: *"If my antenna receives all radio waves passing through the air,
   - **The Password Myth**: RTSP password authentication only protects the *initial login* (preventing someone from starting a stream).
   - Once the monitoring room logs in, plain `rtsp://` streams the actual video frames (RTP H.264/H.265) **completely unencrypted**.
   - If the Wi-Fi network is unencrypted (or open), a hacker in Monitor Mode **does not need the password at all**! They simply capture the unencrypted video frames floating through the air while the stream is active, and view the live video.
+
+---
+
+## 8. Physics Demystified: Why EM Waves Don't Clash & Are Radio Waves Different?
+
+### 1. Why Don't Electromagnetic Waves Clash or Shatter in the Air?
+
+Imagine two flashlight beams crossing each other in a dark room:
+- When you shine Flashlight A and Flashlight B so their light beams cross, the beams **pass straight through each other** without knocking light out of the air or bouncing off each other!
+
+**This is the Principle of Superposition (Wave Linearity)**:
+- Electromagnetic waves do **not** have physical mass or solid surfaces. They are oscillations of electric and magnetic fields.
+- When two radio waves cross paths in free air, they pass right through each other unharmed and continue on their way.
+- *However*, if two waves of the exact same frequency hit the **same receiver antenna at the exact same microsecond**, their electrical voltages combine at the antenna, creating confusion. That is why devices use **CSMA/CA (Listen Before Speaking)** so two devices don't try to wiggle the receiving antenna at the same instant!
+
+---
+
+### 2. Are Radio Waves Different from Electromagnetic Waves?
+
+**No! They are the EXACT SAME physical phenomenon.**
+
+Radio waves, Wi-Fi, Microwaves, Infrared, Visible Light, X-Rays, and Gamma Rays are all **Electromagnetic (EM) Waves**. They are all energy traveling at the speed of light.
+
+The **ONLY difference** between them is their **Frequency** (vibration speed):
+
+| Electromagnetic Wave Type | Frequency Range | Human Perception | Common Application |
+| :--- | :--- | :--- | :--- |
+| **Radio Waves / Wi-Fi** | Low (3 kHz – 300 GHz) | Invisible | Wi-Fi (2.4/5/6 GHz), Cellular, FM Radio |
+| **Infrared** | Medium (300 GHz – 400 THz) | Felt as heat | TV Remotes, Night-Vision Cameras |
+| **Visible Light** | High (400 THz – 790 THz) | **Seen as colors** | Red, Green, Blue light |
+| **X-Rays** | Ultra-High (> 30 PHz) | Invisible (High energy) | Medical X-Ray imaging |
+
+> **The Piano Analogy**: Think of a piano keyboard. A low bass note, a middle C, and a high treble note are **all sound waves**. They just vibrate at different speeds! Similarly, Wi-Fi and Red Light are **both EM waves**—Wi-Fi is just a much lower "note" on the electromagnetic keyboard that human eyes cannot see.
