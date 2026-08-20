@@ -98,3 +98,32 @@ They used **two brilliant physics tricks** to bypass human reflexes entirely:
 - BUT across the Solar System, the extra distance light travels across Earth's orbit around the Sun is **300 million kilometers**!
 - Across 300 million kilometers, light takes **17 full minutes** to travel!
 - Rømer didn't need a fast clock—he just used a standard 17th-century pendulum clock to measure 17 minutes!
+
+---
+
+## 6. How Scientists Calculated Secrets of the Sun
+
+No human has ever visited the Sun (it is 150 million km away and a giant ball of nuclear fire!). How did scientists measure its distance, composition, temperature, and mass?
+
+### 1. How They Measured Distance to the Sun (~150 Million km)
+- **Triangulation / Parallax (1761 – 1769)**:
+  Hold your thumb out at arm's length. Close your left eye, then your right eye. Your thumb appears to shift position relative to the background.
+  - Astronomers measured the **Transit of Venus** (when Venus crossed in front of the Sun) from two distant places on Earth (e.g., Tahiti and Norway). By measuring the slight angle shift in Venus's position, geometry gave them the Sun's exact distance (~150,000,000 km)!
+  - **Modern Method**: Bouncing radar signals off Venus and Mercury.
+
+### 2. How They Figured Out What the Sun is Made Of (Spectroscopy)
+- **Light Barcodes (Joseph von Fraunhofer, 1814 & Cecilia Payne, 1925)**:
+  When sunlight passes through a glass prism, it creates a rainbow. But if you zoom in, there are hundreds of **missing dark lines** in the rainbow!
+  - Every chemical element (Hydrogen, Helium, Iron) absorbs light at its own unique color wavelengths—acting like a **chemical barcode**!
+  - By reading the black line barcode in sunlight, scientists proved the Sun is **73% Hydrogen and 25% Helium**. *(Fun Fact: Helium was discovered in sunlight before it was ever found on Earth! That's why it was named after Helios, the Greek god of the Sun).*
+
+### 3. How They Calculated the Sun's Temperature (~5,500°C Surface)
+- **Color = Temperature**:
+  When you heat up a piece of iron, first it glows dull red (cooler), then bright orange, then glowing yellow-white (hotter).
+  - By analyzing the exact color spectrum peak of sunlight (which peaks in yellow-green visible light), physics laws (Wien's Law) proved the Sun's surface temperature is **5,500°C** (and 15 million°C at its core!).
+
+### 4. How They Calculated the Sun's Mass (330,000x Earth)
+- **Orbital Gravity Math**:
+  Earth orbits the Sun once every 365 days at a distance of 150 million km.
+  - To keep Earth moving in an orbit of that size without flying off into deep space, the Sun's gravitational pull must be a specific strength.
+  - Using Newton's gravity laws, scientists calculated that the Sun's mass must be **2 × 10³⁰ kg** (330,000 times heavier than Earth!).
