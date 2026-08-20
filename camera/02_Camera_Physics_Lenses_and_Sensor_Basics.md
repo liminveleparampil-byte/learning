@@ -69,3 +69,54 @@ To capture color images, engineers place a tiny color filter grid over the senso
 
 ### Demosaicing (ISP Reconstruction)
 The camera's **Image Signal Processor (ISP)** chip reads the raw mosaic pattern and mathematically interpolates neighboring Red, Green, and Blue pixel values to construct a full 24-bit RGB color photo!
+
+---
+
+## 4. History: The Birth of the Pixel & Why We Use RGB (Red, Green, Blue)
+
+### 1. How Was the PIXEL Invented? (Russell Kirsch, 1957)
+The word **Pixel** is an abbreviation for **"Picture Element"** (*Pix* = Picture, *El* = Element).
+
+- **The First Digital Image (1957)**: At the US National Bureau of Standards, engineer **Russell Kirsch** built a drum scanner connected to a room-sized SEAC computer.
+- He scanned a black-and-white photograph of his 3-month-old son onto a 176×176 grid.
+- Each tiny square dot in the grid was given a 1-bit value (`0` for black, `1` for white)—creating the **world's first digital image and the birth of the Pixel**!
+
+---
+
+### 2. Why RGB? How Red, Green, and Blue Came into the Picture
+
+Why don't digital cameras and screens use Red, Yellow, Blue (like painting)? Why is all digital technology based on **RGB**?
+
+#### A. Human Biology (The 3 Color Cones in Your Eye)
+In 1802, scientist **Thomas Young** discovered that the human eye is **biologically hardwired for RGB**:
+- Your retina contains 3 types of color-sensing cells called **Cone Cells**:
+  1. **Red Cones**: Sensitive to long-wavelength light.
+  2. **Green Cones**: Sensitive to medium-wavelength light.
+  3. **Blue Cones**: Sensitive to short-wavelength light.
+- Every color in the universe that a human perceives is created when your brain combines signals from these 3 cone cells!
+
+#### B. The First RGB Color Photograph (James Clerk Maxwell, 1861)
+Physicist **James Clerk Maxwell** proved that you can produce any real-world color by combining Red, Green, and Blue light:
+
+1. He took 3 separate black-and-white photos of a tartan ribbon through **Red, Green, and Blue glass filters**.
+2. He projected all 3 black-and-white images simultaneously onto a wall using 3 light projectors (one fitted with a Red filter, one Green, one Blue).
+3. When the 3 colored light beams overlapped on the wall, **the world's first full-color projected photograph appeared!**
+
+---
+
+### 3. How RGB Works on Screens Today (Subpixels)
+
+Every pixel on your phone, TV, or laptop screen contains 3 microscopic light emitters called **Subpixels**:
+
+```
+[ Red Subpixel ]  +  [ Green Subpixel ]  +  [ Blue Subpixel ]  ---> 1 Pixel
+```
+
+By varying the brightness of R, G, and B subpixels from level 0 (off) to 255 (full power):
+- **Red + Green** = **Yellow**
+- **Green + Blue** = **Cyan**
+- **Red + Blue** = **Magenta**
+- **Red + Green + Blue (All Full)** = **Pure White**
+- **Red + Green + Blue (All Off)** = **Pure Black**
+
+This simple 3-color combination generates $256 \times 256 \times 256 = \mathbf{16.7\text{ Million Colors}}$ for every pixel on screen!
