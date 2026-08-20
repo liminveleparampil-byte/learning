@@ -84,6 +84,16 @@ If you are an embedded engineer designing a board or choosing Wi-Fi modules, **w
 
 ---
 
+### 5. The Golden Rule of Wireless Physics: The Fundamental Trade-off
+
+$$\begin{aligned}
+\text{High Frequency (5 / 6 GHz)} &\longrightarrow \text{Shorter Wavelength} \longrightarrow \mathbf{\text{Maximum Speed}} \text{ but } \mathbf{\text{Worse Wall Penetration}} \\
+\text{Low Frequency (2.4 GHz)} &\longrightarrow \text{Longer Wavelength} \longrightarrow \mathbf{\text{Lower Speed}} \text{ but } \mathbf{\text{Better Wall Penetration}}
+\end{aligned}$$
+
+#### How Real-World Devices Handle This Trade-off:
+- **Automatic Band Steering**: When you sit next to your router in the living room, your phone connects to **5 GHz / 6 GHz** for max speed. When you walk into the backyard behind 3 concrete walls, your phone automatically switches to **2.4 GHz** so the connection doesn't drop!
+
 ## 3. Channels and Bandwidth
 
 A Wi-Fi frequency band is divided into **Channels** (like radio stations):
