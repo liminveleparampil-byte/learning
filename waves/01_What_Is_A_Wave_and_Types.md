@@ -94,6 +94,41 @@ Asteroids don't have engines, so how do they travel through space at 50,000 km/h
 
 ---
 
+### 1.4 Gravity & Spaceship Return Mechanics
+
+#### 1. How Does a Spaceship Return to Earth from Space?
+If a vacuum has no friction to slow a ship down, how do astronauts return home?
+
+1. **Retro-Braking (Firing Engines Forward)**: To slow down, astronauts flip the spaceship 180 degrees and fire their rocket engines in the direction they are traveling. Shooting exhaust gas forward pushes the ship backward, dropping its speed.
+2. **Gravity Pull**: Once the ship slows down below orbital speed, Earth's gravity pulls the spaceship down toward Earth.
+3. **Atmospheric Air Braking**: As the ship enters Earth's upper atmosphere, thick air molecules rub against the heat shield at 28,000 km/h, creating massive air resistance (drag) that slows the ship down to a few hundred km/h.
+4. **Parachutes**: Parachutes open in the lower atmosphere to land safely in the ocean or on land.
+
+---
+
+#### 2. How Is Gravity Born? (The Vacuum vs. Gravity Misconception)
+
+> **Critical Misconception**: *"Vacuum means no gravity."*  
+> **Reality**: Vacuum means **no air**. Gravity exists everywhere in space! Astronauts on the International Space Station still experience **90% of Earth's gravity**—they float only because they are in continuous free-fall (orbit) around Earth!
+
+- **How Gravity Is Born**: **Mass Creates Gravity**.
+  - Every physical object that has matter (mass) naturally attracts all other matter toward itself.
+  - The more mass an object has, the stronger its gravitational pull!
+  - **The Trampoline Analogy**: Imagine placing a heavy bowling ball on a flexible trampoline. The bowling ball creates a deep dip. Smaller marbles naturally roll down the dip toward the bowling ball! Planets warp the fabric of space (Spacetime), pulling nearby objects inward.
+
+---
+
+#### 3. Why Do Different Planets Have Different Gravity?
+Because every planet is made of a **different amount of mass**:
+
+| Celestial Body | Mass Relative to Earth | Surface Gravity | What It Feels Like |
+| :--- | :--- | :--- | :--- |
+| **The Moon** | 1/80th of Earth's mass | 1/6th of Earth | You weigh 6x lighter! You can jump over a car. |
+| **Earth** | 1.0 (Base) | 1.0 ($9.8\text{ m/s}^2$) | Normal human weight. |
+| **Jupiter** | 318x Earth's mass | 2.4x Earth | You weigh 2.4x heavier! Extreme crushing weight. |
+
+---
+
 ## 2. Wave Motion: Transverse vs. Longitudinal
 
 Waves are also classified by **how the wave vibrates relative to the direction it travels**:
