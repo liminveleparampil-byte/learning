@@ -33,6 +33,25 @@ All waves in the universe belong to one of two fundamental families:
 
 ---
 
+### 1.1 What Is a Vacuum & How Does It Exist?
+
+A **Vacuum** is simply a volume of space that contains **zero (or almost zero) physical matter or air molecules**.
+
+- **In Normal Air**: The air around you is filled with trillions of invisible gas molecules (nitrogen, oxygen) constantly zooming around and bumping into your skin.
+- **In a Vacuum**: All those gas molecules have been removed or are absent. It is empty space!
+
+#### How Can a Vacuum Exist?
+
+1. **In Outer Space (Natural Vacuum)**:
+   Gravity pulls gas, dust, and matter together to form stars, planets, and moons. In the vast empty spaces between planets and galaxies, gravity pulled almost all the matter away, leaving a near-perfect vacuum void of air molecules.
+
+2. **On Earth (Artificial Vacuum)**:
+   On Earth, you create a vacuum by taking a sealed container (like a glass tube or metal flask) and using a vacuum pump to suck out all the air molecules inside.
+   - **Lightbulbs**: Air is sucked out of traditional glass lightbulbs so the hot glowing wire inside doesn't react with oxygen and burn up instantly.
+   - **Thermos Flasks**: The gap between the inner and outer glass walls has no air (a vacuum), so heat cannot conduct across and escape!
+
+---
+
 ## 2. Wave Motion: Transverse vs. Longitudinal
 
 Waves are also classified by **how the wave vibrates relative to the direction it travels**:
