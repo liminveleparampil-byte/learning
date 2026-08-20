@@ -106,6 +106,36 @@ Imagine speaking into a microphone:
 
 ---
 
+### 2.2 The Gain Dilemma: Why High ISO Produces Artificial Noise
+
+**YES! YOU ARE 100% CORRECT!** 
+
+This is one of the most important concepts in camera engineering: **Sensor Gain (ISO) does NOT add real light to the picture!**
+
+#### The Fundamental Problem:
+- If a sensor bucket in a dark room only collected **2 real light photons**, turning up the Gain (ISO) **does not create more light**.
+- Instead, the camera simply takes those 2 photons and **multiplies the weak electrical signal artificially**.
+
+#### Why High Gain Creates Fake "Noise" (Signal-to-Noise Ratio / SNR):
+Every electronic silicon chip generates tiny natural background electrical heat/static (**Thermal Noise**):
+
+1. **Bright Light (High Signal = Clean Photo)**:
+   - Real Light Signal = 10,000 electrons.
+   - Background Chip Static = 2 electrons.
+   - The real light easily swamps the tiny chip static. The resulting photo is crisp and clean!
+2. **Dark Light + High Gain (Weak Signal Amplified = Grainy Photo)**:
+   - Real Light Signal = 2 electrons.
+   - Background Chip Static = 2 electrons.
+   - When you turn up the **GAIN (Volume Knob)** by $100\times$, the camera multiplies the 2 real light electrons to 200... **BUT IT ALSO MULTIPLIES THE 2 CHIP STATIC ELECTRONS TO 200!**
+   - The camera chip cannot distinguish between real light electrons and background chip static. It renders the amplified static as **fake colored dots, grainy noise, and muddy details**.
+
+#### How Modern Smartphone "Night Mode" Solves This:
+Instead of relying purely on artificial Gain (high ISO), modern smartphone cameras (iPhone / Android) use **Computational Frame Stacking**:
+- The phone silently snaps **10 fast photos in 1 second** at low gain.
+- The Image Signal Processor (ISP) overlays and adds the 10 photos together in software, **accumulating 10x more real photons** into the buckets without amplifying fake background noise!
+
+---
+
 ## 3. How Digital Sensors Capture Color (The Bayer Filter)
 
 Silicon image sensors are **completely colorblind**! Silicon pixels only measure the *number of photons* hitting them (brightness/intensity), producing a black-and-white image.
