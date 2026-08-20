@@ -66,3 +66,27 @@ $$\begin{aligned}
 | **Physical SD Card Theft** | Encrypt onboard storage using Linux **LUKS / dm-crypt** tied to a hardware Secure Element / TPM / NXP CAAM crypto engine. |
 | **ONVIF Protocol Leak** | Ensure the ONVIF service binds **exclusively to HTTPS/TLS** (block unencrypted HTTP port 80 ONVIF endpoints). |
 | **Wi-Fi Deauth Jamming** | Enforce **WPA3-Personal or WPA2-PMF (Protected Management Frames)** so attackers cannot send fake Deauthentication frames to disconnect the camera from Wi-Fi. |
+
+---
+
+### 4. Vulnerability Breakdown: Plain RTSP (`rtsp://`) over Ethernet — The Remaining Weak Link
+
+Great job implementing **HTTPS ONVIF** and **Encrypted Storage (LUKS)**! However, if the camera **still runs a plain `rtsp://` video streaming server over Ethernet**:
+
+- **The Vulnerability**: 
+  - Control APIs, AI metadata, and ONVIF are 100% secure behind HTTPS + mTLS.
+  - **HOWEVER**, if the live video feed itself is served over unencrypted `rtsp://`, the RTP video payload packets traveling over the Ethernet wire are **unencrypted**.
+- **How an Attacker Can Exploit It**:
+  - An attacker plugs a laptop into an open Ethernet wall jack in the building (or taps an outdoor camera's cable) and runs an **ARP Spoofing / Poisoning attack**.
+  - The Ethernet switch gets tricked into sending the camera's plain `rtsp://` video packets through the attacker's laptop.
+  - Even though the attacker **cannot control the camera or break HTTPS**, they **CAN watch the live video stream** in VLC/Wireshark because the video bytes flowing over the copper wire are unencrypted!
+
+#### 3 Engineering Solutions to Seal This Final Weak Link:
+
+1. **Upgrade Plain `rtsp://` to `rtsps://` (RTSP over TLS)**: 
+   Wrap the RTSP stream in TLS encryption (supported by GStreamer, FFmpeg, and Live555).
+2. **Tunnel Video Inside Your Existing mTLS HTTPS Connection (WebRTC / WebSockets)**: 
+   Stream live video inside `wss://` (WebSockets over TLS) or **WebRTC (DTLS-SRTP)** directly inside your secure App connection.
+3. **Switch-Level Lockdown (If Plain RTSP is Required for Legacy NVRs)**:
+   - Enable **Dynamic ARP Inspection (DAI)** on managed Ethernet switches to block ARP spoofing.
+   - Enforce **802.1X Port Security** so plugging an unauthorized laptop into a wall jack immediately shuts down the port.
