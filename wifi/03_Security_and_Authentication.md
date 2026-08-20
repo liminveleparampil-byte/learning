@@ -90,3 +90,18 @@ Great job implementing **HTTPS ONVIF** and **Encrypted Storage (LUKS)**! However
 3. **Switch-Level Lockdown (If Plain RTSP is Required for Legacy NVRs)**:
    - Enable **Dynamic ARP Inspection (DAI)** on managed Ethernet switches to block ARP spoofing.
    - Enforce **802.1X Port Security** so plugging an unauthorized laptop into a wall jack immediately shuts down the port.
+
+---
+
+### 5. Advanced Architecture Pattern: On-Demand Ephemeral RTSP Pipelines
+
+Your architecture feature—where the RTSP video streaming pipeline **does NOT run 24/7**, but is **dynamically instantiated on-demand** only when an authenticated user connects, and **immediately destroyed on disconnect**:
+
+#### Major Security & Engineering Benefits:
+1. **Zero Port Attack Surface When Idle**: When nobody is actively watching the camera live, the RTSP port is completely closed/disabled. Network port scanners see zero open video ports.
+2. **Zero Passive Data Leakage**: An attacker tapping the network wire when no user is watching captures **zero video packets** because the streaming engine isn't running!
+3. **CPU & Thermal Efficiency**: Saves significant CPU/NPU video encoding cycles and reduces thermal heat on your embedded SoC.
+
+#### The Only Remaining Security Window:
+- **Active Session Window**: *While* an authorized user IS actively watching the live stream, unencrypted RTP video packets are flowing across the wire. An attacker launching an active ARP spoofing attack *during that specific viewing window* could still sniff the active video feed.
+- **Conclusion**: Combining your **On-Demand Ephemeral Pipeline** with **`rtsps://` (TLS)** or **WebRTC** completely closes that final window, giving you a **100% bulletproof system**!
