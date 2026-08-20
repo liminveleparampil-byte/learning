@@ -115,6 +115,25 @@ Replacing heavy glass/metal plates, **George Eastman** invented flexible cellulo
 - Slogan: *"You press the button, we do the rest."*
 - Now anyone could carry a handheld box camera on vacation, snap 100 pictures, and mail the film roll back to Kodak for developing!
 
+### 4. What Is Flexible Celluloid Roll Film & How Did It Work?
+
+Before 1888, photographers had to carry heavy, fragile **glass plates** and liquid chemicals everywhere. If a photographer tripped, their glass plates shattered and all photos were destroyed!
+
+George Eastman's invention of **Celluloid Roll Film** changed photography forever:
+
+#### A. What Is Roll Film Physically?
+- **The Flexible Base**: A long, thin, flexible strip of clear plastic made from **Celluloid** (nitrocellulose).
+- **The Chemical Coating (Emulsion)**: Coated on top of the plastic strip is a sticky gelatin layer filled with millions of microscopic **Silver Halide Crystals** (Silver Bromide).
+
+#### B. How Roll Film Captured Photos (Step-by-Step Chemistry)
+1. **Exposure (Clicking the Shutter)**: When you clicked the camera button, sunlight hit the film strip for a fraction of a second. Light knocked electrons free inside the silver halide crystals, forming an invisible chemical imprint called a **Latent Image**.
+2. **Developing (Liquid Bath)**: In a darkroom, the exposed film was soaked in a chemical developer solution. The developer turned the light-hit silver crystals into dark metallic silver grains, creating a **Film Negative** (bright objects turned dark, dark objects turned light).
+3. **Fixing**: A fixer chemical washed away the remaining unexposed silver crystals so the film was permanently immune to light.
+4. **Paper Printing**: Light was shone through the plastic negative onto photographic paper to print the final positive photo!
+
+#### Why Roll Film Revolutionized the World:
+Instead of carrying heavy glass plates and liquid chemicals for a single photo, a tiny spool of celluloid roll film allowed anyone to snap **24, 36, or 100 photos in a row** on a single plastic strip inside a small handheld box!
+
 ---
 
 ## 3. Era 3: The Digital Era (CCD & CMOS Sensors, 1969 – Present)
