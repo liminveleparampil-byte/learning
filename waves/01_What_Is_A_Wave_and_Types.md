@@ -262,3 +262,31 @@ NASA and observatories fire high-power megawatt pulsed lasers through giant tele
 
 2. **Disturbing Hardware Circuits (Not the Waves)**:
    While a magnet cannot disturb radio waves in the air, placing a powerful magnet directly on a device can distort metal inductors, transformers, or antennas **inside the circuit board**!
+
+---
+
+## 6. What Actually Stops & Disturbs Electromagnetic Waves?
+
+### 1. Does GRAVITY Disturb or Stop EM Waves?
+**YES! Gravity DEFINITELY disturbs and can even completely stop EM waves!**
+
+While static magnetic fields in air do not affect EM waves, **GRAVITY alters EM waves in three major ways**:
+
+1. **Bends EM Waves (Gravitational Lensing)**: Massive stars and galaxies bend light and radio waves as they travel across space.
+2. **Stretches Wave Frequency (Gravitational Redshift)**: As an EM wave tries to escape out of a heavy gravity field, gravity stretches its wavelength, shifting light toward lower frequencies (redshift).
+3. **Traps EM Waves Completely (Black Holes)**: At the Event Horizon of a black hole, gravity curves space so sharply that **EM waves CANNOT escape at all**. Gravity completely traps and stops light/radio waves from leaving!
+
+---
+
+### 2. Is Water the ONLY Thing That Stops EM Waves?
+**NO! Water is just one of many physical materials that block or absorb EM waves.**
+
+Different materials stop different types of EM waves:
+
+| Material | What It Stops / Blocks | How It Blocks It |
+| :--- | :--- | :--- |
+| **Metals (Copper, Aluminum, Foil)** | Wi-Fi, Radio Waves, Microwaves | Free electrons in metal reflect EM waves like a mirror (Faraday Cage). |
+| **Lead & Thick Metal** | X-Rays, Gamma Rays | Dense atomic nuclei absorb high-energy radiation. |
+| **Water ($H_2O$)** | 2.4 GHz Wi-Fi, Microwaves, Infrared | Water molecules resonate and absorb 2.4 GHz wave energy. |
+| **Reinforced Concrete & Brick** | Wi-Fi, Cellular Signals | Dense crystalline structures absorb and scatter radio waves. |
+| **Earth's Ozone Layer ($O_3$)** | Solar Ultraviolet (UV) rays | Ozone molecules absorb harmful high-energy UV light in the atmosphere. |
