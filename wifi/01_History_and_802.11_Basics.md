@@ -27,7 +27,17 @@ The Wi-Fi Alliance introduced consumer-friendly generation names (Wi-Fi 4, 5, 6,
 | :--- | :--- | :--- | :--- | :--- |
 | **2.4 GHz** | Longer wavelength (~12.5 cm). Easily penetrates walls and solid objects. | Great range and wall penetration. | Extreme congestion (Bluetooth, microwaves, neighbors). Only 3 non-overlapping channels (1, 6, 11). | Low-bandwidth IoT devices, long range. |
 | **5 GHz** | Shorter wavelength (~6 cm). Bounces off solid walls. | High speed, less congestion, many channels (up to 24 non-overlapping). | Poor wall penetration and shorter range. | Video streaming, gaming, high-speed data. |
-| **6 GHz** | Ultra-short wavelength (~5 cm). Clean spectrum. | Massive bandwidth (320MHz channels), zero legacy device congestion. | Requires direct line-of-sight or thin walls. | Wi-Fi 6E/7 high-density corporate environments. |
+---
+
+### Concurrent Dual-Radio Hardware in Routers
+
+Does a router transmit both frequencies simultaneously 24/7? **YES, absolutely!**
+
+A Dual-Band Wi-Fi router physically contains **two completely separate radio chips and transceivers inside its hardware enclosure**:
+- **Radio 1 (2.4 GHz Hardware Circuit)**: Continuously broadcasts Beacon frames on 2.4 GHz (e.g., Channel 6).
+- **Radio 2 (5 GHz Hardware Circuit)**: Continuously broadcasts Beacon frames on 5 GHz (e.g., Channel 36).
+
+Because 2.4 GHz and 5 GHz are on completely different frequency bands, both radio chips transmit through the air at the **exact same time** without interfering with each other—just like two different FM radio stations (e.g., 91.1 FM and 106.1 FM) broadcast simultaneously without colliding!
 
 ---
 
