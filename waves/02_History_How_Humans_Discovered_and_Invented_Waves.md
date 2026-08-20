@@ -52,3 +52,27 @@ German physicist **Heinrich Hertz** wanted to prove Maxwell's theory in a labora
    - Replaced bulky vacuum tubes with tiny silicon transistors and quartz crystal resonators.
 4. **Modern Wi-Fi Microchips (1997–Present)**:
    - Today, millions of transistors inside a 5mm Wi-Fi chip oscillate electric currents 2.4 billion or 5 billion times per second to transmit wireless internet to your phone!
+
+---
+
+## 5. How Humans Measured the Speed of Light ($300,000\text{ km/s}$)
+
+For thousands of years, humans believed light was **instantaneous** (moving infinitely fast). How did scientists measure something traveling at an insane 300,000 km per second?
+
+### 1. Galileo's Failed Hilltop Experiment (1638)
+Galileo stood on a hilltop holding a covered lantern. His assistant stood on another hill 1 mile away. Galileo uncovered his lantern, and the assistant uncovered his as soon as he saw Galileo's flash.
+- **Result**: Light traveled 1 mile in microseconds—far faster than human reaction time! Galileo concluded light was "extraordinarily fast or instantaneous."
+
+### 2. Ole Rømer's Jupiter Moons Breakthrough (1676)
+Danish astronomer Ole Rømer was tracking Jupiter's moon, **Io**, as it orbited behind Jupiter.
+- He noticed that when Earth was closer to Jupiter, Io's eclipse happened *earlier* than expected. When Earth moved to the far side of its orbit away from Jupiter, Io's eclipse was **17 minutes late**!
+- Rømer realized: The delay wasn't Io's orbit—it was the extra time light took to travel across the width of Earth's orbit around the Sun! He calculated light speed to be ~220,000 km/s (remarkably accurate for 1676).
+
+### 3. Armand Fizeau's Spinning Cogwheel (1849)
+French physicist Armand Fizeau created the first terrestrial (on Earth) measurement:
+- He shone a light beam through the teeth of a rapidly spinning cogwheel toward a mirror 8 km away.
+- As the wheel spun faster and faster, light passed between tooth #1, traveled 8 km to the mirror, bounced back, and was blocked by tooth #2!
+- By measuring the cogwheel's spin speed, he calculated light speed = **313,000 km/s**!
+
+### 4. Modern Precision: Lunar Laser Ranging (1969 – Present)
+By bouncing laser pulses off retroreflective mirrors left on the Moon by Apollo astronauts, scientists measure the round-trip travel time of **2.56 seconds**, defining the exact speed of light as **299,792.458 km/s**!
