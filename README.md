@@ -6,7 +6,8 @@ This repository is dedicated to keeping track of everything I learn. It serves a
 
 *(You can add topics here as you learn, for example:)*
 
-* **[Ethernet](./ethernet/)**: Networking basics, OSI model, and Ethernet protocols.
+* **[Ethernet](./ethernet/)**: Networking basics, OSI model, Ethernet hardware split (MAC/PHY), Device Tree DTS configuration, and Linux bring-up.
+* **[Wi-Fi](./wifi/)**: IEEE 802.11 standards, SDIO/PCIe hardware interfaces, Device Tree DTS nodes, Linux wireless stack (`mac80211`/`cfg80211`), `wpa_supplicant`, `hostapd`, and bring-up.
 * **Programming Languages**: (e.g., Python, Rust, JavaScript)
 * **Tools & Frameworks**: (e.g., React, Docker, Git)
 * **Concepts**: (e.g., Data Structures, System Design, Algorithms)
