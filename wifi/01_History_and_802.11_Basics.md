@@ -112,3 +112,29 @@ Think of a **Highway with 11 Lanes** or **FM Radio Stations**:
    - Microwave ovens (leak 2.4 GHz RF noise).
    - Bluetooth devices (share the 2.4 GHz spectrum).
    - Other nearby Wi-Fi routers operating on the exact same channel.
+
+---
+
+## 7. How Do Dozens of Devices Coexist on the Same Frequency?
+
+In a typical apartment building, there may be dozens of Wi-Fi routers, smartphones, laptops, Bluetooth earbuds, and smart TVs all broadcasting 2.4 GHz or 5 GHz signals in the exact same air space. 
+
+How does the network not turn into total chaos? How do devices sort through the mess?
+
+### 1. CSMA/CA ("Listen Before Speaking")
+Wi-Fi devices don't just blast radio waves non-stop. Before transmitting a packet, a Wi-Fi chip **listens to the air for a fraction of a millisecond**. If it hears another device talking on the channel, it pauses and waits a random microsecond timer before speaking.
+
+### 2. BSSID Filtering (Digital Address Labels)
+Your laptop receives *every single 2.4 GHz wave* passing through your room (including your neighbor's YouTube video!). 
+
+However, every Wi-Fi frame has a digital header containing the **BSSID (the MAC address of your specific router)**:
+- Packet labeled `BSSID = MyHomeRouter` $\rightarrow$ Wi-Fi chip decodes it and hands it to the OS.
+- Packet labeled `BSSID = NeighborRouter` $\rightarrow$ Wi-Fi chip ignores and drops it instantly in hardware without bothering the CPU.
+
+### 3. Bluetooth Frequency Hopping (FHSS)
+Bluetooth earbuds also operate in the 2.4 GHz band, so why don't they crash your Wi-Fi?
+- Bluetooth doesn't stay on one fixed frequency. It uses **Frequency Hopping**: it jumps between 1,600 different micro-frequencies every second!
+- If a Bluetooth jump collides with a Wi-Fi packet, only 1 tiny packet is lost. Wi-Fi detects the missing packet and retransmits it in under 1 millisecond.
+
+### 4. Mathematical Wave Separation (OFDM)
+Modern Wi-Fi splits a single channel into dozens of sub-frequencies that are **mathematically orthogonal** (their wave peaks align with the exact zero-crossing points of neighboring waves). This allows multiple data streams to travel side-by-side without corrupting each other.
