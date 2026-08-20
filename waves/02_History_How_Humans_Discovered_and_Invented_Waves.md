@@ -76,3 +76,25 @@ French physicist Armand Fizeau created the first terrestrial (on Earth) measurem
 
 ### 4. Modern Precision: Lunar Laser Ranging (1969 – Present)
 By bouncing laser pulses off retroreflective mirrors left on the Moon by Apollo astronauts, scientists measure the round-trip travel time of **2.56 seconds**, defining the exact speed of light as **299,792.458 km/s**!
+
+---
+
+### 5.1 The Genius Trick: How Scientists Timed Light Without Human Reflexes
+
+You might ask: *"If light travels 8 km in just 0.00005 seconds, human eyes cannot see or time 0.00005 seconds! How did Fizeau and Rømer measure it?"*
+
+They used **two brilliant physics tricks** to bypass human reflexes entirely:
+
+#### Trick #1: Converting Microsecond Time into a Mechanical Rotation (Fizeau, 1849)
+- Fizeau did **NOT** use a stopwatch or human reflexes!
+- He simply looked through an eyepiece at a light beam passing through a spinning cogwheel.
+- When the cogwheel spun slowly, he saw the light reflecting back.
+- As he cranked up the wheel speed to an exact spin (12.6 revolutions per second), **the light completely vanished into pitch black!**
+- **Why did it go black?** Because while the light traveled 8 km to the mirror and 8 km back, the wheel turned just enough for a metal tooth to block the returning light from reaching his eye!
+- Fizeau didn't time light with his eyes—he just looked for when the light went black, and read the spin speed (RPM) off a mechanical gear counter! Simple gear math gave him the speed of light.
+
+#### Trick #2: Using Astronomical Distances (Rømer, 1676)
+- Over short distances (like 1 kilometer), light travels in a fraction of a microsecond.
+- BUT across the Solar System, the extra distance light travels across Earth's orbit around the Sun is **300 million kilometers**!
+- Across 300 million kilometers, light takes **17 full minutes** to travel!
+- Rømer didn't need a fast clock—he just used a standard 17th-century pendulum clock to measure 17 minutes!
