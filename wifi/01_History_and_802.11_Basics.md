@@ -149,3 +149,10 @@ You might ask: *"If my antenna receives all radio waves passing through the air,
 #### Why can't an attacker easily read your passwords in Monitor Mode?
 1. **WPA2 / WPA3 Wi-Fi Encryption (Layer 2)**: On a secure Wi-Fi network, the payload of every frame is encrypted using unique secret keys (**Pairwise Transient Keys / PTK**). Even if an attacker captures your raw frames in Monitor Mode, the data payload looks like scrambled gibberish.
 2. **HTTPS / TLS Encryption (Layer 7)**: Even on an unencrypted open Wi-Fi network (e.g. coffee shop Wi-Fi), modern websites use **HTTPS**. Your passwords and credit card data are encrypted end-to-end between your browser and the target server.
+
+#### Real-World Case Study: Can a Hacker Watch Live Streams from 10–20 Wi-Fi Cameras?
+
+- **Scenario A: Unencrypted Network / Plain RTSP (`rtsp://`)** $\longrightarrow$ **YES, 100%!**
+  If the Wi-Fi cameras transmit over an unencrypted network or use plain `rtsp://` / `http://` video streams, a hacker standing nearby with a Wi-Fi card in **Monitor Mode** can capture the raw video packets out of the air and reconstruct the **live video streams in real time** using tools like Wireshark or VLC!
+- **Scenario B: Encrypted Network (WPA2/WPA3) + RTSPS (`rtsps://`)** $\longrightarrow$ **NO.**
+  If the Wi-Fi network uses WPA2/WPA3 or encrypted video streaming (SRTP/RTSPS), an attacker in Monitor Mode only sees encrypted binary blocks and cannot view the video feeds.
