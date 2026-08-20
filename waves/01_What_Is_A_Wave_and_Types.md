@@ -129,6 +129,32 @@ Because every planet is made of a **different amount of mass**:
 
 ---
 
+### 1.5 Can We Remove Gravity & How Black Holes Work
+
+#### 1. Can We Completely Remove or Shield Against Gravity?
+**NO.** In physics, it is impossible to "turn off" gravity or build an anti-gravity shield.
+
+- **Why?**: Light can be blocked by a wall, and magnetic fields can be blocked by a metal cage (Faraday shield). But **Gravity passes straight through every element, wall, and material in the universe** without being blocked!
+- **How We Create "Weightlessness" (Free Fall)**:
+  While you cannot turn off gravity, you can create the *feeling* of zero gravity by **falling**.
+  - **In Orbit (ISS)**: Astronauts float because the space station is constantly falling toward Earth while moving sideways at 28,000 km/h.
+  - **Parabolic Planes ("Vomit Comet")**: An airplane climbs high and dives straight down, giving passengers 30 seconds of weightlessness inside the cabin while falling.
+
+---
+
+#### 2. Do Black Holes Use Gravity to Swallow Planets?
+**YES! A Black Hole is the ultimate extreme concentration of gravity in the universe.**
+
+- **How a Black Hole Is Born**: When a giant star (20x heavier than our Sun) runs out of fuel, it collapses under its own immense gravity into an infinitely dense point called a **Singularity**.
+- **Extreme Spacetime Dip**: Because immense mass is packed into a point of almost zero size, it creates an infinitely steep gravitational dip in the fabric of space.
+- **The Event Horizon (Point of No Return)**: The boundary around a black hole where gravity becomes so strong that **nothing—not even Light (the fastest thing in the universe)—can escape!**
+
+> **The Black Hole Vacuum Myth**:  
+> People think a black hole acts like a giant cosmic vacuum cleaner sucking in the whole galaxy.  
+> **Truth**: If you replaced our Sun with a black hole of the *exact same mass*, Earth would **NOT** get sucked in! Earth would continue orbiting the black hole in the exact same path. A black hole only traps objects that get too close and cross its **Event Horizon** boundary!
+
+---
+
 ## 2. Wave Motion: Transverse vs. Longitudinal
 
 Waves are also classified by **how the wave vibrates relative to the direction it travels**:
