@@ -119,3 +119,31 @@ Unlike RTSP (where encryption is optional), the **WebRTC Standard MANDATES Encry
 1. **Signaling Security**: Stream setup and SDP exchange travel inside **HTTPS / WSS (`wss://`)**.
 2. **Media Payload Encryption (DTLS-SRTP)**: WebRTC encrypts all audio and video frames using **DTLS** (Datagram Transport Layer Security) and **SRTP** (Secure Real-time Transport Protocol) with **AES-128 or AES-256**.
 3. **Over-The-Wire Verdict**: Even if an attacker taps the physical Ethernet cable or executes ARP spoofing while the WebRTC stream is active, **100% of the video bytes are AES encrypted**. The attacker sees nothing but unreadable binary noise!
+
+---
+
+### 7. Dual-Path Streaming Architecture Analysis (Server WebRTC vs. Direct VLC RTSP)
+
+In your camera system, there are two distinct streaming paths:
+
+```
+                  +---> Path A: WebRTC (DTLS-SRTP) ---> Server App [100% AES Encrypted]
+                  |
+[ Embedded Cam ] -+
+                  |
+                  +---> Path B: Ephemeral Plain RTSP -> VLC Player [Password Auth, Unencrypted Video]
+```
+
+#### Detailed Security Assessment of Both Paths:
+
+- **Path A (Server App via WebRTC)**:
+  - **100% Encrypted & Bulletproof**. Even if an attacker taps the Ethernet cable or runs ARP spoofing, all WebRTC video bytes are AES encrypted.
+
+- **Path B (Direct VLC via Plain RTSP)**:
+  - **Password Protected**: Prevents unauthorized clients from starting an RTSP session.
+  - **On-Demand Ephemeral**: RTSP server only runs while VLC is actively connected. When VLC stops, port 554 closes.
+  - **Active Session Exposure**: *While* an operator is actively watching the stream in VLC, the video bytes (RTP over UDP/TCP) travel unencrypted over the Ethernet cable. An attacker executing an ARP spoofing attack *during that active VLC session* could capture the live feed.
+
+#### How to Harden Path B (Direct Player Access):
+1. **Use HLS over HTTPS (`https://camera_ip/stream.m3u8`)**: VLC Media Player natively plays HLS streams over HTTPS out of the box! This allows direct VLC playback while keeping 100% TLS encryption.
+2. **Use RTSPS (`rtsps://camera_ip:322/live`)**: Wrap the RTSP stream in TLS, which VLC also supports natively via its TLS module.
