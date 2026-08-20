@@ -290,3 +290,33 @@ Different materials stop different types of EM waves:
 | **Water ($H_2O$)** | 2.4 GHz Wi-Fi, Microwaves, Infrared | Water molecules resonate and absorb 2.4 GHz wave energy. |
 | **Reinforced Concrete & Brick** | Wi-Fi, Cellular Signals | Dense crystalline structures absorb and scatter radio waves. |
 | **Earth's Ozone Layer ($O_3$)** | Solar Ultraviolet (UV) rays | Ozone molecules absorb harmful high-energy UV light in the atmosphere. |
+
+---
+
+## 7. Why Can't We Build Vehicles That Travel At or Above Light Speed?
+
+If human electronic circuits can generate Wi-Fi and radio EM waves traveling at $300,000\text{ km/s}$, why can't we build a physical spaceship that travels at or above light speed?
+
+### 1. Massless Waves vs. Physical Mass (The Core Rule)
+- **EM Waves (Light / Wi-Fi)**: Composed of **photons**, which have **ZERO physical mass** ($m = 0$). Because photons weigh nothing, they naturally travel at light speed ($c = 300,000\text{ km/s}$) the microsecond they are created!
+- **Physical Vehicles (Spaceships, Cars, Humans)**: Made of atoms which have **MASS** ($m > 0$).
+
+---
+
+### 2. The Infinite Energy Barrier ($E = mc^2$)
+According to Einstein's Special Relativity:
+- As an object with mass speeds up closer to the speed of light, its mass/inertia increases exponentially.
+- To accelerate a physical object with mass to **100% the speed of light** requires **INFINITE ENERGY**!
+- There is not enough energy in the entire universe to accelerate a 1 kg metal block to 100% light speed, let alone a heavy 10,000 kg spaceship.
+
+---
+
+### 3. Why Faster-Than-Light (FTL) Travel Violates Time & Cause-Effect
+- If a vehicle traveled **faster than light**, relativity math shows that time would run **backward** for the vehicle!
+- This creates **Causality Violations** (e.g. a rocket landing on Mars before it launched from Earth). The universe strictly forbids physical mass or signals from exceeding the cosmic speed limit $c$.
+
+---
+
+### How Theoretical Physics Tries to Bypass This (Warp Drives)
+Since moving a vehicle *through* space faster than light is impossible:
+- **Warp Drive (Alcubierre Concept)**: Instead of moving the spaceship through space, contract space in front of the ship and expand space behind it—moving the fabric of space itself (since space itself has no mass and can expand faster than light!).
